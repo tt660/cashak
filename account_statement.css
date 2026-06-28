@@ -1,0 +1,228 @@
+:root {
+  --accent: #2563eb;
+  --accent-soft: #dbeafe;
+  --text: #0f172a;
+  --muted: #64748b;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Tahoma, Arial, sans-serif;
+  direction: rtl;
+  text-align: right;
+}
+
+.account-statement-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f5ff 0%, #f4ebff 45%, #f9f8ff 100%);
+  color: var(--text);
+}
+
+.account-statement-page .content {
+  padding-bottom: 40px;
+}
+
+.account-statement-page .header-left,
+.account-statement-page .header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.account-statement-page .navbar-inline ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.account-statement-page .reports-main {
+  padding-top: 24px;
+}
+
+.account-statement-page .page-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 26px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 100%);
+  color: #fff;
+  box-shadow: 0 18px 45px rgba(76, 29, 149, 0.2);
+}
+
+.account-statement-page .page-badge {
+  display: inline-flex;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.account-statement-page .page-hero h2 {
+  margin: 8px 0 6px;
+  font-size: 1.45rem;
+  font-weight: 800;
+}
+
+.account-statement-page .page-hero p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.account-statement-page .page-hero__pill {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.account-statement-page .card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.account-statement-page .card::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 90px;
+  height: 90px;
+  background: rgba(124, 58, 237, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.account-statement-page .card h4 {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.account-statement-page .btn {
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-weight: 700;
+}
+
+.account-statement-page .btn:hover {
+  transform: translateY(-1px);
+}
+
+.account-statement-page .form-select,
+.account-statement-page .form-control,
+.account-statement-page textarea {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  background: #fff;
+}
+
+.account-statement-page .form-select:focus,
+.account-statement-page .form-control:focus,
+.account-statement-page textarea:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.14);
+  outline: none;
+}
+
+.account-statement-page .btn-outline-primary,
+.account-statement-page .btn-outline-secondary,
+.account-statement-page .btn-outline-success,
+.account-statement-page .btn-outline-warning,
+.account-statement-page .btn-outline-info,
+.account-statement-page .btn-outline-dark {
+  border: 1px solid #d8c7ff;
+  background: #fff;
+  color: #4c1d95;
+}
+
+.account-statement-page .data-panel {
+  background: linear-gradient(135deg, #f8fbff 0%, #ffffff 100%);
+}
+
+.account-statement-page #dashboardArea {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.account-statement-page .dashboard-card {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 14px;
+  position: relative;
+  overflow: hidden;
+}
+
+.account-statement-page .dashboard-card::before {
+  content: "";
+  position: absolute;
+  inset: auto -20px -20px auto;
+  width: 90px;
+  height: 90px;
+  background: rgba(20, 184, 166, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.account-statement-page .header {
+  background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 100%);
+  color: #fff;
+}
+
+.account-statement-page .logo,
+.account-statement-page .navbar-inline a,
+.account-statement-page .icon-btn,
+.account-statement-page .welcome,
+.account-statement-page .muted {
+  color: #fff;
+}
+
+.account-statement-page .navbar-inline a:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.account-statement-page .icon-btn {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.account-statement-page .card {
+  border-top: 4px solid #8b5cf6;
+  border-right: 4px solid #8b5cf6;
+}
+
+.account-statement-page .card .btn {
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.account-statement-page .data-panel {
+  border: 1px solid rgba(124, 58, 237, 0.16);
+}
+
+.account-statement-page .btn-primary {
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+  color: #fff;
+}
+
+.account-statement-page .btn-outline-danger {
+  color: #dc2626;
+  border-color: #fecaca;
+}

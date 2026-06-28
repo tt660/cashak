@@ -1,0 +1,684 @@
+:root {
+  --accent: #2563eb;
+  --accent-soft: #dbeafe;
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #dc2626;
+  --purple: #7c3aed;
+  --text: #0f172a;
+  --muted: #64748b;
+  --surface: #ffffff;
+  --surface-alt: #f8fafc;
+  --border: #e2e8f0;
+  --shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Tahoma, Arial, sans-serif;
+  direction: rtl;
+  text-align: right;
+}
+
+.add-cash-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f5ff 0%, #f4ebff 45%, #f9f8ff 100%);
+  color: var(--text);
+}
+
+.add-cash-page .content {
+  padding-bottom: 40px;
+}
+
+.add-cash-page .header-left,
+.add-cash-page .header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.add-cash-page .navbar-inline ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.add-cash-page .page-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 26px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 100%);
+  color: #fff;
+  box-shadow: 0 18px 45px rgba(76, 29, 149, 0.2);
+}
+
+.add-cash-page .page-badge {
+  display: inline-flex;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.add-cash-page .page-hero h2 {
+  margin: 8px 0 6px;
+  font-size: 1.45rem;
+  font-weight: 800;
+}
+
+.add-cash-page .page-hero p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.add-cash-page .page-hero__pill {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.add-cash-page .main {
+  padding: 24px 0;
+}
+
+.add-cash-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 6px 0;
+}
+
+.add-cash-page .page-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.add-cash-page .page-sub {
+  margin-top: 6px;
+  color: var(--muted);
+}
+
+.add-cash-page .card,
+.add-cash-page .controls {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.add-cash-page .controls {
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+.add-cash-page .form-group label,
+.add-cash-page .form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.add-cash-page .form-control,
+.add-cash-page .form-select,
+.add-cash-page input[type="text"],
+.add-cash-page select,
+.add-cash-page textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  transition: all 0.2s ease;
+  background: #fff;
+}
+
+.add-cash-page .form-control:focus,
+.add-cash-page .form-select:focus,
+.add-cash-page input:focus,
+.add-cash-page select:focus,
+.add-cash-page textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14);
+  outline: none;
+}
+
+.add-cash-page .btn,
+.add-cash-page button {
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-weight: 600;
+  border: none;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.add-cash-page .btn:hover,
+.add-cash-page button:hover {
+  transform: translateY(-1px);
+}
+
+.add-cash-page .btn-primary,
+.add-cash-page .btn-success {
+  background: linear-gradient(135deg, var(--purple) 0%, #6d28d9 100%);
+  color: #fff;
+  box-shadow: 0 12px 24px rgba(124, 58, 237, 0.2);
+}
+
+.add-cash-page .btn-outline-secondary,
+.add-cash-page .btn-outline-dark {
+  background: #fff;
+  color: #334155;
+  border: 1px solid var(--border);
+}
+
+.add-cash-page .wallet-list {
+  display: grid;
+  gap: 12px;
+}
+
+.add-cash-page .wallet-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.add-cash-page .wallet-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.add-cash-page .wallet-name {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.add-cash-page .wallet-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.add-cash-page .wallet-balance {
+  font-weight: 700;
+  color: var(--success);
+}
+
+.add-cash-page .muted {
+  color: var(--muted);
+}
+
+.add-cash-page .btn,
+.add-cash-page button {
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-weight: 700;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.add-cash-page .btn:hover,
+.add-cash-page button:hover {
+  transform: translateY(-1px);
+}
+
+.add-cash-page .btn-primary {
+  box-shadow: 0 12px 24px rgba(124, 58, 237, 0.2);
+}
+
+.add-cash-page .form-control,
+.add-cash-page .form-select,
+.add-cash-page input,
+.add-cash-page select,
+.add-cash-page textarea {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  background: #fff;
+}
+
+.add-cash-page .form-control:focus,
+.add-cash-page .form-select:focus,
+.add-cash-page input:focus,
+.add-cash-page select:focus,
+.add-cash-page textarea:focus {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.14);
+  outline: none;
+}
+
+.add-cash-page .analytics .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.add-cash-page .wallet-cards {
+  display: grid;
+  grid-template-columns: repeat(0, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.add-cash-page .main-right {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+section.wallet-cards {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 16px 0;
+}
+
+#walletCards,
+.add-cash-page .cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Professional product-like wallet card */
+.add-cash-page .wallet-card {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, var(--surface) 0%, #fbf8ff 100%);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.add-cash-page .wallet-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.14);
+}
+
+.add-cash-page .wallet-card .card-body {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.add-cash-page .wallet-card .card-media {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  flex: 0 0 64px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--purple) 0%, #a78bfa 100%);
+  box-shadow: inset 0 -6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.add-cash-page .wallet-card .card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.add-cash-page .wallet-card .card-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.add-cash-page .wallet-card .card-meta {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.add-cash-page .wallet-card .card-price {
+  font-weight: 800;
+  color: var(--purple);
+  font-size: 1.05rem;
+}
+
+.add-cash-page .wallet-card .card-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.add-cash-page .wallet-card .card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.08);
+  color: var(--purple);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+/* subtle decorative accent */
+.add-cash-page .wallet-card::after {
+  content: "";
+  position: absolute;
+  inset: auto -16px -16px auto;
+  width: 96px;
+  height: 96px;
+  background: rgba(124, 58, 237, 0.06);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .add-cash-page .wallet-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .add-cash-page .wallet-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .add-cash-page .wallet-card {
+    flex: 0 1 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .add-cash-page .wallet-card .card-body {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .add-cash-page .wallet-card .card-media {
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+  }
+}
+
+.add-cash-page .modal {
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.add-cash-page .modal-content {
+  border-radius: 22px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.add-cash-page .table-responsive table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.add-cash-page .table-responsive th,
+.add-cash-page .table-responsive td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: right;
+}
+
+.add-cash-page .table-responsive th {
+  background: #f8fafc;
+  color: #475569;
+}
+
+.add-cash-page {
+  background: linear-gradient(135deg, #f8f5ff 0%, #f4ebff 45%, #f9f8ff 100%);
+}
+
+.add-cash-page .header {
+  background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 100%);
+  color: #fff;
+}
+
+.add-cash-page .logo,
+.add-cash-page .navbar-inline a,
+.add-cash-page .icon-btn,
+.add-cash-page .welcome,
+.add-cash-page .muted {
+  color: #fff;
+}
+
+.add-cash-page .navbar-inline a:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.add-cash-page .icon-btn {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.add-cash-page .card,
+.add-cash-page .controls {
+  border-top: 4px solid #8b5cf6;
+  border-right: 4px solid #8b5cf6;
+}
+
+.add-cash-page .btn-primary {
+  background: linear-gradient(135deg, var(--purple) 0%, #6d28d9 100%);
+  color: #fff;
+  border: none;
+  box-shadow: 0 12px 24px rgba(124, 58, 237, 0.22);
+}
+
+/* Header / Navbar consistent with home.css */
+.add-cash-page .header {
+  background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 100%);
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(76, 29, 149, 0.18);
+}
+
+.add-cash-page .container-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.add-cash-page .logo {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.add-cash-page .navbar-inline a {
+  margin-left: 10px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.add-cash-page .navbar-inline a:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.add-cash-page .icon-btn {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  border-radius: 12px;
+  padding: 8px 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.add-cash-page .icon-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+}
+
+/* card accent */
+.add-cash-page .card {
+  border-top: 4px solid #8b5cf6;
+  border-right: 4px solid #8b5cf6;
+}
+
+/* Hover and elevated card styles like reports */
+.add-cash-page .card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.add-cash-page .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 48px rgba(15, 23, 42, 0.12);
+}
+
+/* Decorative accents similar to reports */
+.add-cash-page .card::before,
+.add-cash-page .card::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+.add-cash-page .card::before {
+  content: "";
+  position: absolute;
+  top: -25px;
+  right: -25px;
+  width: 90px;
+  height: 90px;
+  background: rgba(124, 58, 237, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.add-cash-page .card::after {
+  content: "";
+  position: absolute;
+  inset: auto -20px -20px auto;
+  width: 120px;
+  height: 120px;
+  background: rgba(124, 58, 237, 0.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Form labels and controls to match reports */
+.add-cash-page .form-group label,
+.add-cash-page .form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: var(--purple);
+}
+
+.add-cash-page .form-control:focus,
+.add-cash-page .form-select:focus,
+.add-cash-page input:focus,
+.add-cash-page select:focus,
+.add-cash-page textarea:focus {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.14);
+  outline: none;
+}
+
+/* Table styles */
+.add-cash-page .table-responsive table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.add-cash-page .table-responsive th,
+.add-cash-page .table-responsive td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: right;
+}
+.add-cash-page .table-responsive thead th {
+  background: #f8fafc;
+  color: #475569;
+}
+
+/* Modal panel styling */
+.add-cash-page .modal-panel {
+  background: var(--surface);
+  border-radius: 18px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  max-width: 720px;
+  margin: 40px auto;
+}
+.add-cash-page .modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.add-cash-page .modal-footer {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  padding-top: 12px;
+}
+
+/* Outline secondary style like reports */
+.add-cash-page .btn-outline-secondary {
+  background: #fff;
+  color: #4c1d95;
+  border: 1px solid #d8c7ff;
+}
+
+/* Ensure page-hero consistent spacing on small screens */
+@media (max-width: 720px) {
+  .add-cash-page .page-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
