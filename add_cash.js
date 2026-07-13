@@ -465,6 +465,19 @@
           }
         }
         cdWrap.appendChild(cdBar);
+        async function swalConfirm(message) {
+  const result = await Swal.fire({
+    title: "تأكيد",
+    text: message,
+    icon: "warning",
+    showCancelButton: true,
+    confirmButtonText: "نعم",
+    cancelButtonText: "إلغاء",
+    reverseButtons: true
+  });
+
+  return result.isConfirmed;
+}
 
         const smalls = document.createElement("div");
         smalls.className = "small";
