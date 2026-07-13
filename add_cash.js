@@ -465,19 +465,6 @@
           }
         }
         cdWrap.appendChild(cdBar);
-        async function swalConfirm(message) {
-  const result = await Swal.fire({
-    title: "تأكيد",
-    text: message,
-    icon: "warning",
-    showCancelButton: true,
-    confirmButtonText: "نعم",
-    cancelButtonText: "إلغاء",
-    reverseButtons: true
-  });
-
-  return result.isConfirmed;
-}
 
         const smalls = document.createElement("div");
         smalls.className = "small";
@@ -499,14 +486,16 @@
         btnDelete.addEventListener("click", async () => {
           if (
             !(await swalConfirm(
-              "هل أنت متأكد من حذف هذه المحفظة؟ نعم لحذف، لا لإلغاء",
+              "هل أنت متأكد من حذف هذه المحفظة؟ نعم لحذف، لا لإلغاء"
             ))
-          )
-            return;
+          )return;
+            
           const idx = wallets.findIndex((x) => x.id === w.id);
+        
           if (idx >= 0) {
             wallets.splice(idx, 1);
             saveWalletsToStorage();
+            console.log(idx, "deleted wallet", w.id);
           }
           renderTable();
         });
@@ -972,6 +961,20 @@
     if (!el) return;
     el.textContent = `${selectedWallets.size} محدد`;
   }
+
+  async function swalConfirm(message) {
+  const result = await Swal.fire({
+    title: "تأكيد",
+    text: message,
+    icon: "warning",
+    showCancelButton: true,
+    confirmButtonText: "نعم",
+    cancelButtonText: "إلغاء",
+    reverseButtons: true
+  });
+
+  return result.isConfirmed;
+}
 
   async function zeroSelected() {
     if (selectedWallets.size === 0) return alert("لم يتم تحديد أي محفظة");
